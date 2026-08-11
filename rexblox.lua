@@ -1,5 +1,5 @@
 --[[
-    REXBLOX - Универсальная версия для всех эксплойтов
+    REXXBLOX - Универсальная версия для всех эксплойтов
     Версия: 2.3
     Тема: Чёрная с жёлтым логотипом и изображением
     Совместимость: Xeno, KRNL, Synapse X, Script-Ware, Fluxus, Vega X и др.
@@ -23,7 +23,7 @@ pcall(function()
     VirtualInputManager = game:GetService("VirtualInputManager")
 end)
 
--- Цветовая схема REXBLOX
+-- Цветовая схема REXXBLOX
 local Colors = {
     Background = Color3.fromRGB(15, 15, 15),
     Secondary = Color3.fromRGB(25, 25, 25),
@@ -139,7 +139,7 @@ TitleText.Name = "TitleText"
 TitleText.Size = UDim2.new(1, -90, 1, 0)
 TitleText.Position = UDim2.new(0, 42, 0, 0)
 TitleText.BackgroundTransparency = 1
-TitleText.Text = "REXBLOX"
+TitleText.Text = "REXXBLOX"
 TitleText.TextColor3 = Colors.Accent
 TitleText.TextSize = 18
 TitleText.Font = Enum.Font.GothamBlack
@@ -449,7 +449,7 @@ StatusLabel.Name = "StatusLabel"
 StatusLabel.Size = UDim2.new(1, -20, 1, 0)
 StatusLabel.Position = UDim2.new(0, 10, 0, 0)
 StatusLabel.BackgroundTransparency = 1
-StatusLabel.Text = "REXBLOX готов"
+StatusLabel.Text = "REXXBLOX готов"
 StatusLabel.TextColor3 = Colors.TextDark
 StatusLabel.TextSize = 13
 StatusLabel.Font = Enum.Font.Gotham
@@ -687,10 +687,12 @@ pcall(function()
     Tween:Play()
 end)
 
-UpdateStatus("REXBLOX v2.3")
+UpdateStatus("REXXBLOX v2.3")
 
-print("REXBLOX v2.3 загружен")
+print("REXXBLOX v2.3 загружен")
 print("Insert/F - показать/скрыть")
 print("X | Y | Z - поля ввода")
+print("Авто-ТП: зелёный = вкл / красный = выкл")
+print("Анти-АФК: зелёный = вкл / красный = выкл (клавиша W)")
 print("Авто-ТП: зелёный = вкл / красный = выкл")
 print("Анти-АФК: зелёный = вкл / красный = выкл (клавиша W)")
